@@ -1,4 +1,4 @@
-# Résumé coaching 2a
+# Résumé
 
 ```diff
 + Dans le wiki, le contexte du projet est présenté : présentation du client, son domaine d'activité, son métier,…
