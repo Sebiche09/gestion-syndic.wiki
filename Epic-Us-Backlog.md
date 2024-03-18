@@ -19,13 +19,13 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 # 2. EPICs
 
-_Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
+_décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
 
 # 3. User Stories
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
-_Au fur et à mesure de l'avancement di projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
+_Au fur et à mesure de l'avancement du projet, vous complèterez les User Stories. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
 
 Pour rappel, une US analysée comporte :
 - un **nom correct** (Le titre est sous forme "en tant que …, je souhaite… afin de…")
