@@ -18,22 +18,19 @@
  
 ## 1.1 Présentation du client 
 
-Notre client est un étudiant en gestion à Mons, il a comme projet de gérer le développement d'une application pour son TFE.
+Notre client est SOGIM-syndic, un syndic qui gère plusieurs immeubles
 
 ## 1.2 Contacts avec le client
 
-Nous contactons le client via une section "discussion client" dans discord et nous lui donnons accès au wiki github du projet pour que le client puisse voir en tant réel l'avancée de l'équipe
+Nous contactons le client via des réunions périodique ainsi que par message 
 
 ### 1.2.1 Organisation des interactions avec le client
 
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
  
-_[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
-
-
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
+| 16/03/2023   |Les aspects du projet  |/                   |
 |              |                       |                    |
 |              |                       |                    |
 
@@ -45,7 +42,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 ## 2.2. Description du besoin 
 
-Le projet présenté ici est un projet passionnant, le but de celui-ci est de proposer à une population le moyen de commander et communiquer avec les producteurs du coin au moyen d'un site web et d'une application téléphone. 
+Le projet présenté ici est un projet passionnant, le but de celui-ci est de proposer aux entreprises de syndic un moyen d'automatiser la plupart de leurs tâches pour ainsi faciliter la gestion des batiments et minimiser les erreurs.
 
 ## 2.3. Solution imaginée avec le client 
 
