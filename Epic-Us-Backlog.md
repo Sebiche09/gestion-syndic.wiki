@@ -1,4 +1,4 @@
-# Résumé coaching 2b 
+# Résumé
 ```diff
 + Les utilisateurs de l'application sont identifiés et présentés dans le Wiki dans le backlog, éventuellement en utilisant des personas. 
 + Les EPIC(regroupement logique de fonctionnalités) sont définies et décrites pour le projet, un EPIC par étudiant. 
