@@ -1,37 +1,34 @@
-# Dev Web - Groupe 02 - Projet Local Eat
+# SOGIM-SYNDIC - Projet syndic web app
 
 ## Membres du groupe
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-Huybrechts Louis | Nini1551 | [Lien US] | [Lien US] 
 Vleminckx Sebastien | Sebiche09 | [Lien US] | [Lien US] 
-Vervaeren Lucien | Insanytil | [Lien US] | [Lien US] 
-Verbiest Mateo | Correba | [Lien US] | [Lien US] 
+
 
 
 ## Description du projet
 
-Notre client est Zachary Talibi, un ami étudiant en gestion à Mons (FUCAM) qui fait un stage en indépendant dans le cadre de l'incubateur UCL-FUCAM dont le projet consiste en une plateforme web qui met en contact des producteurs locaux et des clients afin de proposer une sorte de marché version numérique. 
-L'objectif ici n'est pas de proposer une plateforme d'e-commerce mais surtout de prôner le côté social et pousser les clients à se diriger directement chez ou vers les producteurs.    
+Le projet vise à développer un logiciel syndic automatisé offrant une gestion complète et efficace pour les syndics immobiliers. Cette solution permettra de simplifier la gestion des tâches administratives, financières et de communication, en automatisant les processus tels que la gestion des factures, la communication avec les fournisseurs et les employés, ainsi que la récupération des extraits bancaires. À travers une interface conviviale, les utilisateurs pourront accéder aux fonctionnalités nécessaires à la gestion de leur syndic, garantissant ainsi une expérience optimale et une productivité accrue.  
   
 ## Technologies choisies
 
 * Backend : Angular
-* Frontend : Go
+* Frontend : Go + gin
 * DB : MySQL
 * ... 
 
 ## Site du projet
 
 [Accès au site du projet](https://url_to_fill)
-[Accès au GitHub du projet](https://github.com/Insanytil/Dev-Web-2024)
+[Accès au GitHub du projet](https://github.com/Sebiche09/gestion-syndic)
 
 
 ## Liens vers les outils
 
 * [Gestionnaire de tâches - GitHub Projects](https://github.com/users/Insanytil/projects/1)
-* [Gestionnaire de temps - Clockify](https://app.clockify.me/projects/65d4b5ca8cd0554765c03477/edit#tasks)
+* [Gestionnaire de temps - Clockify](https://app.clockify.me/projects/65f8ce855a84aa2ea9dabb59/edit#tasks)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
