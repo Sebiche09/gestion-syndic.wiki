@@ -27,7 +27,7 @@ Le projet vise à développer un logiciel syndic automatisé offrant une gestion
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches - GitHub Projects](https://github.com/users/Insanytil/projects/1)
+* [Gestionnaire de tâches - GitHub Projects](https://github.com/users/Sebiche09/projects/3)
 * [Gestionnaire de temps - Clockify](https://app.clockify.me/projects/65f8ce855a84aa2ea9dabb59/edit#tasks)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
