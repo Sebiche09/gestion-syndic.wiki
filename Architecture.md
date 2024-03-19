@@ -1,4 +1,4 @@
-# Résumé coaching 3 
+# Résumé
 ```diff
 + Le groupe montre en démo que backend et frontend choisis sont installés et fonctionnent (au moins les bases).
 + Idéalement le groupe peut également faire le lien pour accéder à la base de données choisie.
