@@ -1,4 +1,4 @@
-# Résumé coaching 6.b
+# Résumé
 ```diff
 ORGANISATION DU GROUPE [A COMPLETER CI-DESSOUS]
 + Le groupe présente sur le wiki la manière dont le groupe s'organise : planification des échanges et rencontres, déroulement et timing des réunions et séances de travail, outils de communication utilisés, …
