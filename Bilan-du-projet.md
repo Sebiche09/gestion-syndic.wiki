@@ -15,14 +15,6 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Global 
 
-## Etudiant 1
-
-## Etudiant 2
-
-## Etudiant 3
-
-## Etudiant 4
-
 # 3. Bilan de la Collaboration
 
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
