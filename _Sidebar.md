@@ -18,8 +18,6 @@
 5. 
    [5.a API](https://github.com/Sebiche09/gestion-syndic/wiki/API)
 
-    [5.b US persos détaillées](https://github.com/Sebiche09/gestion-syndic/wiki/Us-personelles)
-
 6. 
     [6.a Déploiement](https://github.com/Sebiche09/gestion-syndic/wiki/deploiement)
 
