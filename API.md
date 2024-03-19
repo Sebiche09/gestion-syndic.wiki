@@ -1,4 +1,4 @@
-# Résumé coaching 5.a
+# Résumé
 ```diff
 + Les choix de conception de l'API sont expliqués sur le Wiki : Ressources exposées, choix de nommage, technologie utilisée… Les noms et conventions utilisés sont cohérents.
 + La documentation de l'API est accessible depuis le Wiki.  Elle est claire et bien organisée. 
