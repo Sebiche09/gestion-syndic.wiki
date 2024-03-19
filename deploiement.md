@@ -1,4 +1,4 @@
-# Résumé coaching 6.a
+# Résumé
 ```diff
 + Le groupe a pu mettre en ligne l'application développée dans son état actuel.
 + Le groupe peut expliquer ce qu'il a dû faire pour héberger et déployer, et justifier les choix. 
