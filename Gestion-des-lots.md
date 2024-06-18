@@ -35,5 +35,4 @@ Cette épic vise à développer les fonctionnalités nécessaires pour gérer et
       - Date d'envoi de la facture
       - Nombre de rappels déjà envoyés
       - Nombre de jours depuis l'envoi de la facture
-
-   
+      - Renvoyer vers la facture dans "gestion des factures"
