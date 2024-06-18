@@ -1,5 +1,3 @@
-# Epic: Gestion des Utilisateurs et des Rôles
-
 ## Description
 Cette épic vise à développer les fonctionnalités nécessaires pour gérer les différents types d'utilisateurs et leurs rôles au sein de l'application de syndic. Les utilisateurs auront des accès et des capacités différents en fonction de leurs rôles.
 
