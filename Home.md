@@ -16,7 +16,7 @@ Le projet vise à développer un logiciel syndic automatisé offrant une gestion
 
 * Backend : Angular
 * Frontend : Go + gin
-* DB : MySQL
+* DB : PostgreSQL
 * ... 
 
 ## Site du projet
