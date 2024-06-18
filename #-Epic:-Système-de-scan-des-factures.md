@@ -39,15 +39,6 @@ Cette épic vise à développer les fonctionnalités nécessaires pour développ
 - Une fois la validation faite, la facture doit passer de brouillon à valider
 - Compteur des factures non validées/validée avec une barre de progression pour permettre à l'utilisateur de savoir ou il en est.
 
-### User Story 4: Génération de Rapports
-- **En tant que** : Client et ses employés
-- **Je veux** : pouvoir générer des rapports basés sur les factures scannées et validées
-- **Afin de** :  analyser les dépenses et les paiements effectués
-#### Critères d'acceptation
-- Le système doit permettre de générer des rapports mensuels, trimestriels et annuels.
-- Les rapports doivent inclure les données et des détails sur chaque facture.
-- Les utilisateurs doivent pouvoir exporter les rapports dans différents formats (PDF, Excel).
-
 
 
 
