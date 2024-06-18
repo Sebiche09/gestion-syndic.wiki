@@ -60,7 +60,7 @@
 [système de scan des factures](https://github.com/Sebiche09/gestion-syndic/wiki/%23-Epic:-Syst%C3%A8me-de-scan-des-factures)
 
 [Gestion des factures](https://github.com/Sebiche09/gestion-syndic/wiki/Gestion-des-factures)
-[Gestion des (non)-résidents]
+[Gestion des (non-)résidents](https://github.com/Sebiche09/gestion-syndic/wiki/Gestion-des-(non%E2%80%90)r%C3%A9sidents)
 Provisions
 
 Appels de fond
