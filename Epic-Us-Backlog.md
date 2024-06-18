@@ -58,8 +58,11 @@
 # 2. EPICs
 
 [système de scan des factures](https://github.com/Sebiche09/gestion-syndic/wiki/%23-Epic:-Syst%C3%A8me-de-scan-des-factures)
+
 [Gestion des factures](https://github.com/Sebiche09/gestion-syndic/wiki/Gestion-des-factures)
+
 Provisions
+
 Appels de fond
 
 
