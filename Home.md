@@ -5,6 +5,8 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 Vleminckx Sebastien | Sebiche09 | [Lien US] | [Lien US] 
+Alois Souris | Alois | [Lien US] | [Lien US] 
+
 
 
 
