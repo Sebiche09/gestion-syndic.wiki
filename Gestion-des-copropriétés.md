@@ -22,29 +22,53 @@ Cette épic vise à développer les fonctionnalités nécessaires pour gérer et
    - Plan du bâtiment
    - Numéro de cadastre
    - Préfixe de la copropriété
-   - Liste des (non-)propriétaires (dans un onglet à part)
-      - Ne pas oublier de préciser la conciergerie en haut de page
-
-   - Fournisseurs de la copropriété (dans un onglet à part)
-      - Nom du fournisseur avec lien vers la fiche signalétique du fournisseur
-      - Adresse
-      - Téléphone
-      - Catégorie
-      - Nombre de factures à payer pour l'exercice
-
    - Date de l'assemblée générale (AG)
    - Exercice comptable
    - Date de création
-   - Liste des clefs de répartition (dans un onglet à part)
-      - A un nombre de lots
-      - Répartition (% de la copropriété)
-   
-   - Tableau des factures (dans un onglet à part) 
-      - Afficher les factures concernant cette copropriété (voir gestion des factures)
-      - numéro de facture
-      - montant de la facture
-      - Voir le statut des factures (payé, pas payé, brouillon)
-      - Date d'envoi de la facture
-      - Nombre de rappels déjà envoyés
 
+### User Story 2: Liste des (non-)propriétaires de la copropriété
+- **En tant que** : Client et ses employés
+- **Je veux** : Pouvoir accéder rapidement à la fiche descriptive de chaque (non-)propriétaires de la copropriété
+- **Afin de** : simplifier la recherche d'une donnée précise
    
+#### Critères d'acceptation
+- La conciergerie en haut de page
+- Lister les NP de la copropriété
+    - (voir gestion des lots)
+
+### User Story 3: Liste des fournisseurs de la copropriété
+- **En tant que** : Client et ses employés
+- **Je veux** : Pouvoir accéder rapidement à la fiche descriptive de chaque fournisseur de la copropriété
+- **Afin de** : simplifier la recherche d'une donnée précise
+   
+#### Critères d'acceptation
+- Lister les fournisseurs de la copropriété
+   - Nom du fournisseur avec lien vers la fiche signalétique du fournisseur
+   - Adresse
+   - Téléphone
+   - Catégorie
+   - Nombre de factures à payer pour l'exercice
+
+### User Story 4: Liste des clefs de répartition de la copropriété
+- **En tant que** : Client et ses employés
+- **Je veux** : Pouvoir accéder rapidement à la fiche descriptive de chaque clefs de répartition de la copropriété
+- **Afin de** : simplifier la recherche d'une donnée précise
+   
+#### Critères d'acceptation
+- Lister les clefs de répartition de la copropriété
+   - A un nombre de lots
+   - Répartition (% de la copropriété)
+
+### User Story 5: Liste factures de la copropriété
+- **En tant que** : Client et ses employés
+- **Je veux** : Pouvoir accéder rapidement aux factures de la copropriété
+- **Afin de** : simplifier la recherche d'une donnée précise
+   
+#### Critères d'acceptation
+- Lister les factures de la copropriété
+   - numéro de facture
+   - montant de la facture
+   - Voir le statut des factures (payé, pas payé, brouillon)
+   - Date d'envoi de la facture
+   - Nombre de rappels déjà envoyés
+   - Renvoyer vers la facture dans "gestion des factures"
