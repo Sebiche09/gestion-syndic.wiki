@@ -57,7 +57,7 @@
 
 # 2. EPICs
 
-_décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
+[système de scan des factures](https://github.com/Sebiche09/gestion-syndic/wiki/%23-Epic:-Syst%C3%A8me-de-scan-des-factures)
 
 
 # 3. User Stories
