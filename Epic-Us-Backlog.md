@@ -54,6 +54,8 @@
 
 [Gestion des (non-)résidents](https://github.com/Sebiche09/gestion-syndic/wiki/Gestion-des-(non%E2%80%90)r%C3%A9sidents)
 
+[Gestion des appartements](https://github.com/Sebiche09/gestion-syndic/wiki/Gestion-des-appartements)
+
 Gestion des Provisions
 
 Gestion des Appels de fond
