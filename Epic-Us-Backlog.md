@@ -8,14 +8,52 @@
 ```
 
 # 1. Liste des utilisateurs
+## Administrateur
+- **Description** : Super utilisateur avec tous les accès pour gérer et résoudre les problèmes techniques, configurer le système, et superviser les opérations.
+- **Droits d'accès** :
+  - Accès complet à toutes les fonctionnalités et données.
+  - Gestion des utilisateurs et des rôles.
+  - Accès aux logs et aux rapports.
+  - Capacité de modifier les configurations système.
 
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
-]_
-* Administrateur : [Explication du métier]
+## Administrateur Financier
+- **Description** : Responsable de la gestion financière, avec des accès limités par rapport à l'administrateur général, mais assez pour gérer les clients et effectuer des démonstrations.
+- **Droits d'accès** :
+  - Accès aux données financières et aux rapports financiers.
+  - Gestion des comptes clients.
+  - Capacité à effectuer des transactions financières et des suivis.
+  - Accès limité aux configurations système.
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+## Service Après-Vente (SAV)
+- **Description** : Utilisateur dédié à l'assistance client, au traitement des problèmes, et au reporting des bugs.
+- **Droits d'accès** :
+  - Accès à l'application personnalisée de gestion des tickets d'assistance.
+  - Capacité à visualiser et résoudre les problèmes clients.
+  - Accès aux rapports de bugs et capacité de les soumettre aux développeurs.
+  - Accès limité aux données clients nécessaires pour l'assistance.
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+## Client
+- **Description** : Utilisateur final utilisant les services du syndic pour ses besoins personnels ou professionnels.
+- **Droits d'accès** : 
+  - Accès restreint aux fonctionnalités et aux données personnelles, possibilité de soumettre des tickets d'assistance.
+  - Gestion du compte
+  - Ajout de nouvelles copropriétés
+  - Possibilité d'améliorer l'application avec de nouvelles fonctionnalités
+
+## Employés du Client
+
+### Ouvrier
+- **Description** : Employé du client responsable des interventions techniques et de la maintenance.
+- **Droits d'accès** : Accès aux tickets d'assistance, aux manuels techniques, et aux rapports de maintenance.
+
+### Comptable
+- **Description** : Employé du client responsable des aspects financiers et comptables.
+- **Droits d'accès** : Accès aux données financières, aux transactions, et aux rapports comptables.
+
+### Assistant Administratif
+- **Description** : Employé du client aidant à la gestion des tâches administratives et des documents.
+- **Droits d'accès** : Accès aux données administratives, aux calendriers, et aux fichiers nécessaires pour les opérations courantes.
+
 
 # 2. EPICs
 
