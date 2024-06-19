@@ -58,7 +58,7 @@
 
 [Gestion des copropriétés](https://github.com/Sebiche09/gestion-syndic/wiki/Gestion-des-copropri%C3%A9t%C3%A9s)
 
-[Gestion des fournisseurs]( 
+[Gestion des fournisseurs](https://github.com/Sebiche09/gestion-syndic/wiki/Gestion-des-fournisseurs)
 
 Gestion des Provisions
 
