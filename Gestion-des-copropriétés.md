@@ -25,6 +25,7 @@ Cette épic vise à développer les fonctionnalités nécessaires pour gérer et
    - Date de l'assemblée générale (AG)
    - Exercice comptable
    - Date de création
+   - Numéro de compte (iban)
 
 ### User Story 2: Liste des (non-)propriétaires de la copropriété
 - **En tant que** : Client et ses employés
