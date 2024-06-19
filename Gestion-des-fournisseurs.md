@@ -32,7 +32,7 @@ Cette épic vise à développer les fonctionnalités nécessaires pour gérer et
       - Période du contrat
       - Montant
       - Description
-      - numéro de compte en banque (iban)
+      - numéro de compte en banque (iban => MAJ via l'OCR des factures + vérification et envoi d'alerte si numéro de facture changé)
       - Tableau des factures lié au contrat (onglet différent):
            - Afficher les factures concernant ce contrat (voir gestion des factures)
            - copropriété concernée
