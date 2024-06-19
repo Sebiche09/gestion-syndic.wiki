@@ -60,9 +60,14 @@
 
 [Gestion des fournisseurs](https://github.com/Sebiche09/gestion-syndic/wiki/Gestion-des-fournisseurs)
 
+[Gestion des extraits](https://github.com/Sebiche09/gestion-syndic/wiki/Gestion-des-extraits)
+
+[Gestion des comptes en banque]()
+
 Gestion des Provisions
 
 Gestion des Appels de fond
+
 
 
 
