@@ -18,9 +18,10 @@ Cette épic vise à développer les fonctionnalités nécessaires pour gérer le
      - Date de l'extrait
      - Description de l'extrait
      - montant de transactions
+     - Numéro de compte en banque (iban)
 - Les clients doivent pouvoir récupérer les nouveaux extraits au moins une fois par jour.
 - L'API doit permettre la récupération des extraits pour une date spécifique ou une période définie.
--L'API doit permettre de filtrer les extraits par :
+- L'API doit permettre de filtrer les extraits par :
      - Identifiant de la copropriété
      - Date ou période
      - Type d'extrait (le cas échéant).
