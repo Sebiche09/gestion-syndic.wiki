@@ -1,3 +1,7 @@
+## Description
+Cette épic vise à développer les fonctionnalités nécessaires pour gérer les factures des copropriétés
+## User Stories
+
 ### User Story 1: Génération de Rapports (par co-propriété)
 - **En tant que** : Client et ses employés
 - **Je veux** : pouvoir générer des rapports basés sur les factures scannées et validées
