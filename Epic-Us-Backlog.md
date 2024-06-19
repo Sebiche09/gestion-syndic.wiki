@@ -62,7 +62,7 @@
 
 [Gestion des extraits](https://github.com/Sebiche09/gestion-syndic/wiki/Gestion-des-extraits)
 
-[Gestion des comptes en banque]()
+[Gestion des comptes en banque](https://github.com/Sebiche09/gestion-syndic/wiki/Gestion-des-comptes-en-banque)
 
 Gestion des Provisions
 
