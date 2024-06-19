@@ -20,6 +20,7 @@ Cette épic vise à développer les fonctionnalités nécessaires pour gérer et
    - Nom
    - Prénom
    - numéro de téléphone
+   - numéro de compte en banque (iban)
    - email
    - civilité
    - adresse
