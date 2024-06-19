@@ -68,6 +68,8 @@ Gestion des Provisions
 
 Gestion des Appels de fond
 
+Gestion des sinistres
+
 
 
 
