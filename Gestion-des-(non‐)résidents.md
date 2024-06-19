@@ -20,7 +20,7 @@ Cette épic vise à développer les fonctionnalités nécessaires pour gérer et
    - Nom
    - Prénom
    - numéro de téléphone
-   - numéro de compte en banque (iban)
+   - numéro de compte en banque (iban => MAJ via l'OCR des factures + vérification et envoi d'alerte si numéro de facture changé)
    - email
    - civilité
    - adresse
