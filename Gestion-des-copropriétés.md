@@ -18,7 +18,7 @@ Cette épic vise à développer les fonctionnalités nécessaires pour gérer et
    - Nombre de lots
    - Somme des quotités
    - Lots et leurs quotité et lien vers leurs fiches signalétiques
-   - Numéro de compte de la copropriété
+   - Numéros de compte de la copropriété
    - Plan du bâtiment
    - Numéro de cadastre
    - Préfixe de la copropriété
