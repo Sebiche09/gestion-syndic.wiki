@@ -24,6 +24,24 @@ Cette épic vise à développer les fonctionnalités nécessaires pour gérer et
    - Date d'entrée du fournisseur
    - Copropriétés concernées (+ possibilité ajout de nouvelles copropriétés)
    - (nombre d'intervention faites avec ce fournisseur)
+   - Tableau des contrats
+      - Contrat en cours en haut du tableau
+      - numéro de contrat
+      - Date de début du contrat
+      - Date de fin du contrat
+      - Période du contrat
+      - Montant
+      - Description
+      - Tableau des factures lié au contrat (onglet différent):
+           - Afficher les factures concernant ce contrat (voir gestion des factures)
+           - copropriété concernée
+           - numéro de facture
+           - montant de la facture
+           - Voir le statut des factures (payé, pas payé, brouillon)
+           - Date d'envoi de la facture
+           - Nombre de rappels déjà envoyés
+           - Nombre de jours depuis l'envoi de la facture
+           - Renvoyer vers la facture dans "gestion des factures"  
    - Tableau des factures du fournisseur: 
       - Afficher les factures concernant ce fournisseur (voir gestion des factures)
       - copropriété concernée
