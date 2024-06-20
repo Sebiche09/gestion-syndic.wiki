@@ -16,10 +16,10 @@ Le projet vise à développer un logiciel syndic automatisé offrant une gestion
   
 ## Technologies choisies
 
-* Backend : Angular
-* Frontend : Go + gin
+* Backend : Go + Gin go + Gorm + Python
+* Frontend : Angular
 * DB : PostgreSQL
-* ... 
+* Serveur : une instance par client (DB + FTP), une instance IA, une du site web et une de l'OCR pour tout le monde. Pour les instances dédiées à tout le monde, des containers dédiés à la même app se répartissent la charge de travail. Cette charge de travail est gérée par des load-balancers.
 
 ## Site du projet
 
