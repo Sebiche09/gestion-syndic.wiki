@@ -19,7 +19,15 @@ Le projet vise à développer un logiciel syndic automatisé offrant une gestion
 * Backend : Go + Gin go + Gorm + Python
 * Frontend : Angular
 * DB : PostgreSQL
-* Serveur : une instance par client (DB + FTP), une instance IA, une du site web et une de l'OCR pour tout le monde. Pour les instances dédiées à tout le monde, des containers dédiés à la même app se répartissent la charge de travail. Cette charge de travail est gérée par des load-balancers.
+
+## Architecture de l'infrastructure :
+* une instance par client (DB + FTP)
+* une instance IA
+* une instance pour le site web
+* une instance pour l'OCR
+
+Pour les instances dédiées à tout le monde, des containers dédiés à la même app se répartissent la charge de travail. Cette charge de travail est gérée par des load-balancers (API-Gateway). Un second load balancer est disponible à chaque fois pour la redondance.
+Des caches sont utilisés (Redis) ainsi que des CDN pour acccélérer la vitesse de chargement. Un système de DB maître et esclave pourrait être  utilisé dans le futur si le besoin s'en fait sentir. Pour la gestion des flux de données (pour l'IA) un message broker sera utilisé (Rabbit Mq).
 
 ## Site du projet
 
